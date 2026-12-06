@@ -10,6 +10,7 @@ ryuuusm이 Google Play에 출시하는 앱의 개인정보처리방침과 서비
 | 작은 포션 가게 (Little Potion Shop) | [potion.md](potion.md) | [potion-terms.md](potion-terms.md) |
 | 용 랜타디 (Dragon Random TD) | [dragon.md](dragon.md) | [dragon-terms.md](dragon-terms.md) |
 | 로봇 기지 키우기 (Bot Base) | [botbase.md](botbase.md) | [botbase-terms.md](botbase-terms.md) |
+| 최후의 거점 (Last Bastion) | [bastion.md](bastion.md) | [bastion-terms.md](bastion-terms.md) |
 | 생존 분대 (Survival Squad) | [squad.md](squad.md) | [squad-terms.md](squad-terms.md) |
 | 사진 금고 | [photovault.md](photovault.md) | [photovault-terms.md](photovault-terms.md) |
 | 사진첩-잠자는쿠폰찾기 | [giftcon.md](giftcon.md) | [giftcon-terms.md](giftcon-terms.md) |
